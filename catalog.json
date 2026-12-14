@@ -754,7 +754,10 @@
           "deleteUrl": "https://ibb.co/4ZwZTSjm/1f2d95ee27c1bdc11660695571d4e26d"
         }
       ],
-      "updatedAt": "2026-11-05T02:20:30.788Z"
+      "updatedAt": "2026-11-05T02:20:30.788Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225419582
     },
     {
       "id": "p_1787356588740",
@@ -1697,7 +1700,10 @@
           "deleteUrl": "https://ibb.co/h12bxcsQ/c3de9f19d7f4600274ab1d2d6ecbc777"
         }
       ],
-      "updatedAt": "2026-06-18T15:59:35.106Z"
+      "updatedAt": "2026-06-18T15:59:35.106Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225522753
     },
     {
       "id": "p_1780165698190",
@@ -1726,7 +1732,10 @@
           "deleteUrl": "https://ibb.co/gM0NbLVv/622ec6c7930c6e981bd1f93048504d8e"
         }
       ],
-      "updatedAt": "2026-06-18T16:00:03.510Z"
+      "updatedAt": "2026-06-18T16:00:03.510Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225521069
     },
     {
       "id": "p_1780165471836",
@@ -1855,7 +1864,10 @@
           "deleteUrl": "https://ibb.co/BV0MRWRZ/75b31253b3e0e763cf58cb82100f661b"
         }
       ],
-      "updatedAt": "2026-06-18T16:00:49.999Z"
+      "updatedAt": "2026-06-18T16:00:49.999Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225514422
     },
     {
       "id": "p_1780159768145",
@@ -2448,7 +2460,10 @@
           "deleteUrl": "https://ibb.co/TBV1kC3m/0c138919c96f172e9f677e0d582e047e"
         }
       ],
-      "updatedAt": "2026-06-18T16:01:47.113Z"
+      "updatedAt": "2026-06-18T16:01:47.113Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225509610
     },
     {
       "id": "p_1776802539388",
@@ -2572,7 +2587,10 @@
           "publicId": "ymXWQRB9"
         }
       ],
-      "updatedAt": "2026-06-18T16:02:28.852Z"
+      "updatedAt": "2026-06-18T16:02:28.852Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225511206
     },
     {
       "id": "p_1776800530131",
@@ -2620,7 +2638,10 @@
           "publicId": "rrtNnL2"
         }
       ],
-      "updatedAt": "2026-06-18T16:02:42.617Z"
+      "updatedAt": "2026-06-18T16:02:42.617Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225506104
     },
     {
       "id": "p_1776794525997",
@@ -2671,7 +2692,10 @@
           "publicId": "Kp5g8PnQ"
         }
       ],
-      "updatedAt": "2026-06-18T16:02:56.027Z"
+      "updatedAt": "2026-06-18T16:02:56.027Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225503802
     },
     {
       "id": "p_1776793605001",
@@ -2726,7 +2750,7 @@
       "updatedAt": "2026-06-18T16:03:22.302Z",
       "sold": true,
       "paused": false,
-      "soldAt": 1786419744709
+      "soldAt": 1797225501541
     },
     {
       "id": "p_1776788104092",
@@ -3159,7 +3183,10 @@
           "publicId": "sppzthnJ"
         }
       ],
-      "updatedAt": "2026-06-18T16:04:21.961Z"
+      "updatedAt": "2026-06-18T16:04:21.961Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225496381
     },
     {
       "id": "p_1776452785098",
@@ -3452,7 +3479,10 @@
           "publicId": "cXC2f7Bb"
         }
       ],
-      "updatedAt": "2026-06-18T16:05:51.459Z"
+      "updatedAt": "2026-06-18T16:05:51.459Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225493951
     },
     {
       "id": "p_1775859682182",
@@ -4559,7 +4589,10 @@
           "publicId": "VWGBNPwR"
         }
       ],
-      "updatedAt": "2026-04-23T00:36:41.355Z"
+      "updatedAt": "2026-04-23T00:36:41.355Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225471252
     },
     {
       "id": "p_1775502711522",
@@ -4964,7 +4997,10 @@
           "publicId": "r24TGmqQ"
         }
       ],
-      "updatedAt": "2026-04-17T04:13:10.170Z"
+      "updatedAt": "2026-04-17T04:13:10.170Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225467243
     },
     {
       "id": "p_1775446329709",
@@ -5051,9 +5087,9 @@
         }
       ],
       "updatedAt": "2026-04-09T23:01:57.034Z",
-      "sold": false,
+      "sold": true,
       "paused": false,
-      "soldAt": 1786990201954
+      "soldAt": 1797225466392
     },
     {
       "id": "p_1775440914321",
@@ -6092,7 +6128,10 @@
           "publicId": "JW5BMhx7"
         }
       ],
-      "updatedAt": "2026-04-17T03:48:49.963Z"
+      "updatedAt": "2026-04-17T03:48:49.963Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225448870
     },
     {
       "id": "p_1775011158505",
@@ -6475,7 +6514,10 @@
           "publicId": "5g8q3xST"
         }
       ],
-      "updatedAt": "2026-04-16T18:18:31.446Z"
+      "updatedAt": "2026-04-16T18:18:31.446Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797225452154
     },
     {
       "id": "p_1774738633843",
@@ -6927,5 +6969,5 @@
     "p_1792090227403",
     "p_1775425706148"
   ],
-  "updatedAt": "2026-12-04T21:41:42.920Z"
+  "updatedAt": "2026-12-14T05:18:54.150Z"
 }
