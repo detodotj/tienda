@@ -2684,18 +2684,11 @@
       "whatsapp": "526642601992",
       "photos": [
         {
-          "url": "https://i.ibb.co/qMRtgq3Y/12475.jpg",
-          "publicId": "JRzfp6wj"
-        },
-        {
           "url": "https://i.ibb.co/gLr8c2YX/12477.jpg",
           "publicId": "Kp5g8PnQ"
         }
       ],
-      "updatedAt": "2026-06-18T16:02:56.027Z",
-      "sold": true,
-      "paused": false,
-      "soldAt": 1797225503802
+      "updatedAt": "2026-12-14T05:19:16.410Z"
     },
     {
       "id": "p_1776793605001",
@@ -3338,18 +3331,11 @@
       "whatsapp": "526642601992",
       "photos": [
         {
-          "url": "https://i.ibb.co/TqLq52rt/10894.jpg",
-          "publicId": "KzwzHhmW"
-        },
-        {
           "url": "https://i.ibb.co/mVj6MWd6/10897.jpg",
           "publicId": "sdfyMYcy"
         }
       ],
-      "updatedAt": "2026-04-17T04:11:09.739Z",
-      "sold": true,
-      "paused": false,
-      "soldAt": 1786419363097
+      "updatedAt": "2026-12-14T05:19:25.989Z"
     },
     {
       "id": "p_1775861036077",
@@ -3578,10 +3564,6 @@
       "whatsapp": "526642601992",
       "photos": [
         {
-          "url": "https://i.ibb.co/srbXKzf/9950.jpg",
-          "publicId": "NztG9bv"
-        },
-        {
           "url": "https://i.ibb.co/Z1YLSTgV/9951.jpg",
           "publicId": "n8ngBk1b"
         },
@@ -3590,7 +3572,7 @@
           "publicId": "DHYBK5cZ"
         }
       ],
-      "updatedAt": "2026-04-10T22:15:58.960Z"
+      "updatedAt": "2026-12-14T05:19:32.311Z"
     },
     {
       "id": "p_1775859253154",
@@ -6969,5 +6951,5 @@
     "p_1792090227403",
     "p_1775425706148"
   ],
-  "updatedAt": "2026-12-14T05:18:54.150Z"
+  "updatedAt": "2026-12-14T05:19:37.352Z"
 }
