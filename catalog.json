@@ -1,6 +1,35 @@
 {
   "products": [
     {
+      "id": "p_1797365476697",
+      "name": "Bocina inalámbrica con luces led tipo pixel",
+      "price": 230,
+      "category": "Electrónica",
+      "status": "Nuevo",
+      "desc": "Bocina inalámbrica Bluetooth con luces LED tipo píxel de la marca Vivitar (Light-Up Pixel Wireless Speaker).\nCon diseños y animaciones pixeladas iluminadas en la parte frontal.\nReproduce audio de forma inalámbrica.",
+      "subcategory": "Audio",
+      "delivery": "",
+      "whatsapp": "526642601992",
+      "photos": [
+        {
+          "url": "https://i.ibb.co/dwwvwjXq/49387.jpg",
+          "publicId": "XrrPrj6g",
+          "deleteUrl": "https://ibb.co/XrrPrj6g/0470ecd41e8afc51de55ca4ba5cef0c2"
+        },
+        {
+          "url": "https://i.ibb.co/sJ3Z0qhR/49389.jpg",
+          "publicId": "G3PqKRXp",
+          "deleteUrl": "https://ibb.co/G3PqKRXp/36f26ecc107fd22d14db2fbe0ea1e4f2"
+        },
+        {
+          "url": "https://i.ibb.co/ccQtLQnb/49398.jpg",
+          "publicId": "JRH2QHJx",
+          "deleteUrl": "https://ibb.co/JRH2QHJx/692d007fe1f58903a1c2fa300857992b"
+        }
+      ],
+      "updatedAt": "2026-12-15T20:11:16.707Z"
+    },
+    {
       "id": "p_1797362984402",
       "name": "Funda para iPad",
       "price": 320,
@@ -6994,5 +7023,5 @@
     "p_1792090227403",
     "p_1775425706148"
   ],
-  "updatedAt": "2026-12-15T19:29:48.299Z"
+  "updatedAt": "2026-12-15T20:11:21.256Z"
 }
