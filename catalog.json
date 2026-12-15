@@ -1,6 +1,40 @@
 {
   "products": [
     {
+      "id": "p_1797362984402",
+      "name": "Funda para iPad",
+      "price": 320,
+      "category": "Electrónica",
+      "status": "Nuevo",
+      "desc": "Funda folio negra con teclado inalámbrico Bluetooth integrada, de la marca iHome y modelo Type Slim, diseñada para tabletas iPad. Es compatible con el iPad original, iPad 2, iPad 3, iPad 4 y iPad 5.",
+      "subcategory": "Computadoras",
+      "delivery": "",
+      "whatsapp": "526642601992",
+      "photos": [
+        {
+          "url": "https://i.ibb.co/rRLpDmP5/49373.jpg",
+          "publicId": "hJnd3y52",
+          "deleteUrl": "https://ibb.co/hJnd3y52/b41cea1706e08bfe8b3c7c0202ec296b"
+        },
+        {
+          "url": "https://i.ibb.co/8n0s0PZp/49369.jpg",
+          "publicId": "hxy9y2zj",
+          "deleteUrl": "https://ibb.co/hxy9y2zj/be40ca28bcd7ed46959fd61a94361cc6"
+        },
+        {
+          "url": "https://i.ibb.co/nNth41X1/49368.jpg",
+          "publicId": "9kSRB4x4",
+          "deleteUrl": "https://ibb.co/9kSRB4x4/1f73dc8507280fd1ad5aef9e86192234"
+        },
+        {
+          "url": "https://i.ibb.co/mFFvRRwn/49376.jpg",
+          "publicId": "qFF0DDfH",
+          "deleteUrl": "https://ibb.co/qFF0DDfH/90aeb797d60d0077f45948d74ab09cd2"
+        }
+      ],
+      "updatedAt": "2026-12-15T19:29:44.407Z"
+    },
+    {
       "id": "p_1795549923836",
       "name": "Calefactor eléctrico de torre",
       "price": 1400,
@@ -6960,5 +6994,5 @@
     "p_1792090227403",
     "p_1775425706148"
   ],
-  "updatedAt": "2026-12-14T20:22:43.091Z"
+  "updatedAt": "2026-12-15T19:29:48.299Z"
 }
