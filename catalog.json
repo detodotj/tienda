@@ -2590,7 +2590,10 @@
           "publicId": "N60JDBgz"
         }
       ],
-      "updatedAt": "2026-04-21T20:09:26.329Z"
+      "updatedAt": "2026-04-21T20:09:26.329Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797694573303
     },
     {
       "id": "p_1776801836338",
@@ -2892,7 +2895,10 @@
           "publicId": "7x1TLL5W"
         }
       ],
-      "updatedAt": "2026-06-18T16:03:51.509Z"
+      "updatedAt": "2026-06-18T16:03:51.509Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797694574922
     },
     {
       "id": "p_1776786287770",
@@ -2918,7 +2924,10 @@
           "publicId": "609gpS6J"
         }
       ],
-      "updatedAt": "2026-06-18T16:04:04.477Z"
+      "updatedAt": "2026-06-18T16:04:04.477Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797694579351
     },
     {
       "id": "p_1776785854274",
@@ -2944,7 +2953,10 @@
           "publicId": "xSsYkBBy"
         }
       ],
-      "updatedAt": "2026-06-18T16:04:12.822Z"
+      "updatedAt": "2026-06-18T16:04:12.822Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797694579916
     },
     {
       "id": "p_1776637333706",
@@ -6331,7 +6343,10 @@
           "publicId": "ZPs9fT5"
         }
       ],
-      "updatedAt": "2026-04-16T18:44:13.581Z"
+      "updatedAt": "2026-04-16T18:44:13.581Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797694587189
     },
     {
       "id": "p_1775008772331",
@@ -7026,5 +7041,5 @@
     "p_1792090227403",
     "p_1775425706148"
   ],
-  "updatedAt": "2026-12-18T16:10:26.100Z"
+  "updatedAt": "2026-12-19T15:36:29.593Z"
 }
