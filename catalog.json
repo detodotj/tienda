@@ -66,7 +66,7 @@
     {
       "id": "p_1795549923836",
       "name": "Calefactor eléctrico de torre",
-      "price": 1400,
+      "price": 1200,
       "category": "Hogar",
       "status": "Nuevo",
       "desc": "Lasko Revolution II Full Room Heater\ncon rotación de rejilla de 360°, con oscilación, pantalla digital superior, control remoto, modo Auto Eco, carcasa fría al tacto y protección contra sobrecalentamiento y vuelco.",
@@ -95,7 +95,7 @@
           "deleteUrl": "https://ibb.co/bDCSnK2/8e0fae3d7b1bd2481aa66727e986a920"
         }
       ],
-      "updatedAt": "2026-11-24T19:57:38.026Z"
+      "updatedAt": "2026-12-22T03:01:49.191Z"
     },
     {
       "id": "p_1795033512970",
@@ -715,7 +715,10 @@
           "deleteUrl": "https://ibb.co/MkGXhxLM/9447f24c563b1d58f2a0412293402cff"
         }
       ],
-      "updatedAt": "2026-10-30T20:37:12.072Z"
+      "updatedAt": "2026-10-30T20:37:12.072Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1797908535421
     },
     {
       "id": "p_1789062215090",
@@ -7042,5 +7045,5 @@
     "p_1792090227403",
     "p_1775425706148"
   ],
-  "updatedAt": "2026-12-21T22:02:24.128Z"
+  "updatedAt": "2026-12-22T03:02:20.873Z"
 }
