@@ -368,7 +368,10 @@
           "deleteUrl": "https://ibb.co/LW5fjwV/a7dd7784eb2e728fb1c87fa9620afa5f"
         }
       ],
-      "updatedAt": "2026-11-09T19:01:56.587Z"
+      "updatedAt": "2026-11-09T19:01:56.587Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1798145839264
     },
     {
       "id": "p_1794249288932",
@@ -1411,7 +1414,10 @@
           "deleteUrl": "https://ibb.co/HTrZJKNj/8ebacb7c19315f0cd86b69dc0816e67b"
         }
       ],
-      "updatedAt": "2026-08-11T17:51:48.319Z"
+      "updatedAt": "2026-08-11T17:51:48.319Z",
+      "sold": true,
+      "paused": false,
+      "soldAt": 1798145857874
     },
     {
       "id": "p_1784140947847",
@@ -7045,5 +7051,5 @@
     "p_1792090227403",
     "p_1775425706148"
   ],
-  "updatedAt": "2026-12-22T03:02:20.873Z"
+  "updatedAt": "2026-12-24T20:57:41.757Z"
 }
